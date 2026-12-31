@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Subodh Umale — phone, email, and location details in Pune, India.">
+  <meta name="theme-color" content="#000000">
+  <title>Contact | Subodh Umale</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Animated Canvas Starfield Background -->
+  <canvas class="starfield-canvas" id="starfield" aria-hidden="true"></canvas>
+
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a href="index.html" class="brand" aria-label="Subodh Umale Home">
+        <span class="brand-mark">SU</span>
+        <span>Subodh Umale</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="resume.html">Resume</a></li>
+        <li><a class="nav-link is-active" href="contact.html" aria-current="page">Contact</a></li>
+        <li><a class="nav-link" href="https://github.com/dashboard" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+
+      <a class="nav-cta" href="resume.html">Resume</a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-controls="nav-links"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="subpage-hero">
+      <div class="container reveal is-visible">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h1 class="section-title">Contact <span class="gradient-text">Subodh</span></h1>
+        <p class="section-subtitle" style="max-width: 600px; margin-inline: auto;">
+          Feel free to reach out for collaboration, learning opportunities, or internships.
+        </p>
+      </div>
+    </section>
+
+    <section style="padding-top: 1rem;">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="glass-card contact-card reveal is-visible">
+            <h2 class="card-heading">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </span>
+              <span>Contact Details</span>
+            </h2>
+            <div class="contact-methods">
+              <a class="contact-item" href="mailto:subodhumale500@gmail.com">
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <span class="contact-item-body">
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">subodhumale500@gmail.com</span>
+                </span>
+                <button class="copy-btn" type="button" data-copy="subodhumale500@gmail.com" aria-label="Copy email address">Copy</button>
+              </a>
+
+              <a class="contact-item" href="tel:+917387305156">
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span class="contact-item-body">
+                  <span class="contact-label">Phone</span>
+                  <span class="contact-value">7387305156</span>
+                </span>
+                <button class="copy-btn" type="button" data-copy="7387305156" aria-label="Copy phone number">Copy</button>
+              </a>
+
+              <div class="contact-item">
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <span class="contact-item-body">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Pune, India</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card reveal reveal-delay-1 is-visible">
+            <h2 class="card-heading">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </span>
+              <span>Send a Message</span>
+            </h2>
+
+            <form class="contact-form" id="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="sender-name">Your Name</label>
+                  <input class="form-control" id="sender-name" name="name" type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                  <label for="sender-email">Your Email</label>
+                  <input class="form-control" id="sender-email" name="email" type="email" placeholder="you@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-subject">Subject</label>
+                <input class="form-control" id="sender-subject" name="subject" type="text" placeholder="Internship, collaboration, or hello">
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message">Message</label>
+                <textarea class="form-control" id="sender-message" name="message" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button class="btn btn-primary" type="submit">
+                <span>Compose Email</span>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="current-year">2027</span> Subodh Umale. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="https://github.com/dashboard" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
